@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Assignment 6</title>
+        <style>
+            body {
+                font-family: 'Times New Roman', Times, serif;
+                margin: 20px;
+            }
+            #colorBox {
+            width: 150px;
+            height: 150px;
+            background-color: yellow;
+            margin-top: 10px;
+        }
+        </style>
+    </head>
+    <body> 
+        <p id="text">Text</p>
+        <button onclick="changeText()">Change text</button>
+
+        <div id="Div">This is style's</div>
+        <button onclick="changeColor()"> Change color</button>
+        <button onclick="changeSize()"> Change size</button>
+
+        <ul id="itemList">
+            <li>something</li>
+        </ul>
+        <button onClick="addItem()">Add item</button>
+        <button onClick="removeItem()">Remove item</button>
+
+        <div id="colorBox">Task 5</div>
+        <br>
+        <input type="text" id="TextInput" placeholder="Input something">
+        <p>Current Input: <span id="liveText"></span></p>
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addtask()">Add Task</button>
+        <ul id="todoList"></ul> 
+        <script src="script.js"></script>
+    </body>
+</html>
